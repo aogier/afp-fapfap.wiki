@@ -96,8 +96,6 @@ Here is the matrix:
     <td></td>
     <td style="vertical-align: middle; text-align: center;"><h3>&#10003;</h3></td>
   </tr>
-  
-  
   <tr>
     <td>folder is empty</td>
     <td style="vertical-align: middle; text-align: center;"><h3>&#10003;</h3>(10.8)</td>
